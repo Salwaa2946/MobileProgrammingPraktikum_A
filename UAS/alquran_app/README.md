@@ -37,21 +37,7 @@ README ini menjelaskan versi **UAS**.
 | Target mingguan | Target juz per minggu, kartu capaian di halaman awal, dan kalimat sisa target per hari. |
 | Notifikasi pengingat | Pengingat harian pada jam pilihan, berisi capaian target (misalnya "Baru 3 dari 7 juz minggu ini"). Android saja. |
 
-## Tangkapan Layar
 
-> Ganti berkas di bawah dengan screenshot aplikasimu (simpan di folder `docs/screenshots/`).
-
-| Daftar surah | Mode juz | Detail surah |
-|---|---|---|
-| ![Daftar surah](docs/screenshots/daftar.png) | ![Mode juz](docs/screenshots/juz.png) | ![Detail surah](docs/screenshots/detail.png) |
-
-| Riwayat | Tafsir | Profil |
-|---|---|---|
-| ![Riwayat](docs/screenshots/riwayat.png) | ![Tafsir](docs/screenshots/tafsir.png) | ![Profil](docs/screenshots/profil.png) |
-
-| Doa | Target mingguan | Notifikasi |
-|---|---|---|
-| ![Doa](docs/screenshots/doa.png) | ![Target](docs/screenshots/target.png) | ![Notifikasi](docs/screenshots/notifikasi.png) |
 
 ## Sumber Data
 
